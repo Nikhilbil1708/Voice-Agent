@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Piper TTS auto-downloads voice models here (see app/config.py)
+.piper_voices/
